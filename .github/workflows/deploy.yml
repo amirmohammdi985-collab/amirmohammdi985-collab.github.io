@@ -97,6 +97,17 @@ jobs:
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+          
+      - name: Verify Projects Page
+        run: |
+          if [ -f "_site/projects/index.html" ]; then
+            echo "FOUND: Projects page exists!"
+            ls -lh _site/projects/index.html
+          else
+            echo "MISSING: Projects page was not generated!"
+            find _site -iname '*project*' -print
+            exit 1
+          fi
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
