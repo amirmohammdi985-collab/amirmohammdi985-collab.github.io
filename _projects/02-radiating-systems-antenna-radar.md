@@ -8,7 +8,7 @@ category: work
 
 **Course:** Electromagnetism II  
 **Institution:** Sharif University of Technology, Department of Physics  
-**Authors:** Mohammadreza Dehbashi Nejad and Amirreza Mohammadi  
+**Author:** Amirreza Mohammadi  
 **Project Type:** Course Project
 
 ## Abstract
