@@ -4,7 +4,6 @@ title: about
 permalink: /
 subtitle: B.Sc. Physics Student · Sharif University of Technology
 
-
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
@@ -18,7 +17,6 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-
 
 I am an undergraduate Physics student at Sharif University of Technology, Iran, with a strong interest in theoretical and mathematical physics.
 
@@ -48,4 +46,3 @@ Selected projects include work in:
 - Differential Geometry
 
 Detailed descriptions and complete reports are available in the Projects section of this website.
-
