@@ -38,4 +38,4 @@ The second part turns to radar systems. It introduces the radar range equation a
 
 The complete project report is available below.
 
-<a href="{{ '/assets/pdf/projects/electromagnetism-radiating-systems.pdf' | relative_url }}">View / Download the Full Report (PDF)</a>
+<a href="{{ 'assets/pdf/electromagnetism-radiating-systems.pdf' | relative_url }}">View / Download the Full Report (PDF)</a>
