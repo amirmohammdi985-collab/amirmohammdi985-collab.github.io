@@ -1,7 +1,8 @@
+
 ---
 layout: page
-title: projects
 title: Academic Projects
+permalink: /projects/
 description: Selected academic work in theoretical physics, mathematics, and related fields.
 nav: true
 nav_order: 3
@@ -9,6 +10,7 @@ display_categories:
   - work
 horizontal: false
 ---
+
 
 <!-- pages/projects.md -->
 <div class="projects">
