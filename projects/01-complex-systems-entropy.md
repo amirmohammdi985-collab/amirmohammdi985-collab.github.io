@@ -4,6 +4,7 @@ layout: page
 title: "What Is Entropy in Stochastic Thermodynamics?"
 description: "A study of entropy in complex stochastic systems through the Shannon–Khinchin axioms and generalized entropy."
 importance: 1
+category: work
 ---
 
 **Course:** Complex Systems  
