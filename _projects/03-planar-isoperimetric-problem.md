@@ -31,7 +31,7 @@ Key ideas:
 - Use the convex hull of the limiting curve to obtain the required one-sided area estimate.
 - Use the perimeter bound and a scaling contradiction to recover the exact prescribed perimeter.
 
-<a href="{{ '/assets/pdf/projects/isoperimetric-direct-method.pdf' | relative_url }}">View / Download Approach I — Direct Method (PDF)</a>
+<a href="{{ 'assets/pdf/isoperimetric-direct-method.pdf' | relative_url }}">View / Download Approach I — Direct Method (PDF)</a>
 
 ## Approach II — Support Functions and the Blaschke Selection Theorem
 
@@ -48,4 +48,4 @@ Key ideas:
 
 The report also contains an optional appendix identifying the circle as the equality case of the classical isoperimetric inequality. This appendix is logically separate from the main compactness-based existence proof.
 
-<a href="{{ '/assets/pdf/projects/isoperimetric-support-functions.pdf' | relative_url }}">View / Download Approach II — Support Functions (PDF)</a>
+<a href="{{ 'assets/pdf/isoperimetric-support-functions.pdf' | relative_url }}">View / Download Approach II — Support Functions (PDF)</a>
