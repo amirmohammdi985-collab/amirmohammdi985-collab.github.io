@@ -27,8 +27,33 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I am an undergraduate Physics student at Sharif University of Technology, Iran, with a strong interest in theoretical and mathematical physics.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My academic interests focus on the mathematical foundations of physical theories, particularly differential geometry, gravitation, general relativity, quantum theory, and cosmology. I am especially interested in understanding how mathematical structures describe fundamental physical phenomena and how geometric ideas contribute to our understanding of spacetime and the universe.
+
+Through my undergraduate studies, I have developed an interest in exploring the connections between mathematics and fundamental physics, both through formal coursework and independent study.
+
+This website serves as my academic portfolio, documenting selected university projects, technical reports, mathematical investigations, and independent studies. It is intended to provide an overview of my academic interests, the problems I have explored, and the approaches I have used in studying them.
+
+## Research Interests
+
+- Theoretical Physics
+- Mathematical Physics
+- Differential Geometry
+- Gravitation and General Relativity
+- Quantum Theory
+- Cosmology
+
+## Academic Projects
+
+My undergraduate coursework has provided opportunities to explore several areas of physics and mathematics through technical projects and written reports.
+
+Selected projects include work in:
+
+- Electromagnetism II
+- Complex Systems
+- Differential Geometry
+
+Detailed descriptions and complete reports are available in the Projects section of this website.
+
