@@ -49,50 +49,35 @@ cv:
         end_date: "2023-06"
 
     Research Experience:
-      - company: Department of Physics, Sharif University of Technology
-        position: Undergraduate Researcher
-        location: Tehran, Iran
-        end_date: present
-        summary: >-
-          The Dark Dimension, the Swampland Program, and Its Cosmological
-          Aspects. Supervisor: Prof. Amin Faraji Astaneh.
-        highlights:
-          - >-
-            Investigating the theoretical motivation for the dark dimension
-            scenario, including the Swampland Distance Conjecture, dualities,
-            and the relation between dark energy and extra dimensions.
-          - >-
-            Planned investigation of cosmological implications and constraints
-            from observations and short-range gravitational tests.
+      - bullet: >-
+          **The Swampland Program and the Dark Dimension** — Undergraduate
+          research project at the Department of Physics, Sharif University
+          of Technology. Supervisor: Prof. Amin Faraji Astaneh.
+          Investigating quantum-gravity consistency conditions, the
+          Swampland Distance Conjecture, and the Dark Dimension scenario.
 
-      - company: Department of Physics, Sharif University of Technology
-        position: Research Project — Mirror Symmetry
-        location: Tehran, Iran
-        end_date: present
-        summary: "Supervisor: Prof. Alireza Bahraini."
-        highlights:
-          - >-
-            Study of Calabi–Yau mirror symmetry, N = (2, 2) supersymmetric
-            sigma models, T-duality, and gauged linear sigma models.
-          - >-
-            Planned study of Landau–Ginzburg mirrors, worldsheet instantons,
-            quantum corrections, and Gromov–Witten invariants.
+      - bullet: >-
+          **Mirror Symmetry** — Undergraduate research project.
+          Supervisor: Prof. Alireza Bahraini.
+          Studying Calabi–Yau mirror symmetry, N = (2, 2) supersymmetric
+          sigma models, T-duality, and gauged linear sigma models.
 
     Independent Academic Preparation:
-      - name: Quantum Field Theory and Effective Field Theory
-        summary: >-
-          Self-directed study (not formal coursework), including MIT OCW
-          8.323 (Hong Liu) and selected reading from Schwartz and Burgess.
+      - label: Quantum Field Theory and Effective Field Theory
+        details: >-
+          Self-directed study of quantum field theory and effective field
+          theory, including MIT OCW 8.323 and selected reading from
+          Schwartz and Burgess.
 
-      - name: String Theory, Supersymmetry, and Conformal Field Theory
-        summary: >-
-          Selected independent reading from Zwiebach and Polchinski.
+      - label: String Theory and Supersymmetry
+        details: >-
+          Independent study using Zwiebach and Polchinski, with an interest
+          in string theory, supersymmetry, and conformal field theory.
 
-      - name: Mathematical Foundations
-        summary: >-
+      - label: Mathematical Foundations
+        details: >-
           Independent study in topology, differential and algebraic geometry,
-          complex and functional analysis, and abstract algebra, including
-          selected reading from Munkres and Nakahara.
+          complex and functional analysis, and abstract algebra.
 
     Projects:
       - name: What Is Entropy in Stochastic Thermodynamics?
