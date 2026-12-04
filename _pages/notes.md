@@ -25,12 +25,10 @@ Topics include:
 
 Personal notes, derivations, calculations, and supplementary material developed throughout my studies and independent research.
 
-
 ## Learning Resources
 
 Selected references, lecture notes, textbooks, and other resources that I find useful for studying theoretical and mathematical physics.
 
 ---
 
-*This section will be updated as new notes and resources become available.*
-
+_This section will be updated as new notes and resources become available._
