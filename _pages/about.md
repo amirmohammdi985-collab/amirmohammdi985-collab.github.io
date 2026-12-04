@@ -80,7 +80,6 @@ latest_posts:
 
 </div>
 
-
 <section class="home-section">
 
   <p class="home-eyebrow">RESEARCH DIRECTIONS / 02</p>
@@ -134,7 +133,6 @@ latest_posts:
 
 </section>
 
-
 <section class="home-section home-work">
 
   <p class="home-eyebrow">SELECTED ACADEMIC WORK / 03</p>
@@ -151,7 +149,6 @@ latest_posts:
   </a>
 
 </section>
-
 
 <style>
 /* ==========================================

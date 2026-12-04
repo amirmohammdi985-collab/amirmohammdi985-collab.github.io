@@ -5,24 +5,24 @@
 
 /* Light theme */
 :root {
-  --global-bg-color: #F5F4EF;
-  --global-text-color: #192B3A;
-  --global-text-color-light: #657B8A;
-  --global-theme-color: #527C78;
-  --global-hover-color: #365F5B;
-  --global-divider-color: #D8D9D3;
-  --global-card-bg-color: #ECECE5;
+  --global-bg-color: #f5f4ef;
+  --global-text-color: #192b3a;
+  --global-text-color-light: #657b8a;
+  --global-theme-color: #527c78;
+  --global-hover-color: #365f5b;
+  --global-divider-color: #d8d9d3;
+  --global-card-bg-color: #ecece5;
 }
 
 /* Dark theme */
 html[data-theme="dark"] {
-  --global-bg-color: #151F27;
-  --global-text-color: #E8EEE9;
-  --global-text-color-light: #A7B5BB;
-  --global-theme-color: #9BBCAF;
-  --global-hover-color: #C1D8CE;
-  --global-divider-color: #35444B;
-  --global-card-bg-color: #202D35;
+  --global-bg-color: #151f27;
+  --global-text-color: #e8eee9;
+  --global-text-color-light: #a7b5bb;
+  --global-theme-color: #9bbcaf;
+  --global-hover-color: #c1d8ce;
+  --global-divider-color: #35444b;
+  --global-card-bg-color: #202d35;
 }
 
 /* Global typography */
@@ -32,7 +32,10 @@ body {
   letter-spacing: -0.01em;
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   font-weight: 500;
   letter-spacing: -0.035em;
   line-height: 1.2;
@@ -72,7 +75,9 @@ a:hover {
   border: 1px solid var(--global-divider-color);
   background: var(--global-card-bg-color);
   box-shadow: 0 5px 22px rgba(25, 43, 58, 0.045);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .card:hover,
@@ -94,7 +99,7 @@ footer {
 
 /* Text selection */
 ::selection {
-  background: #527C78;
+  background: #527c78;
   color: white;
 }
 
@@ -261,8 +266,9 @@ footer {
   border: 1px solid var(--global-divider-color);
   border-radius: 12px;
   background: var(--global-card-bg-color);
-  transition: transform 0.25s ease,
-              box-shadow 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .interest-card:hover {
@@ -300,7 +306,6 @@ footer {
 /* Mobile */
 
 @media (max-width: 768px) {
-
   .home-hero {
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -322,7 +327,6 @@ footer {
   .home-section {
     padding-top: 3rem;
   }
-
 }
 
 /* ==========================================
@@ -421,7 +425,7 @@ footer {
   border-color: var(--global-theme-color);
 
   box-shadow:
-    0 16px 36px rgba(25, 43, 58, 0.10),
+    0 16px 36px rgba(25, 43, 58, 0.1),
     0 4px 12px rgba(25, 43, 58, 0.04);
 }
 

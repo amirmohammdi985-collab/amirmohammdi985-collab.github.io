@@ -60,7 +60,6 @@ nav_order: 2
 
   </section>
 
-
   <!-- CURRENT RESEARCH -->
 
   <section class="research-section">
@@ -142,7 +141,6 @@ nav_order: 2
 
   </section>
 
-
   <!-- RESEARCH INTERESTS -->
 
   <section class="research-section">
@@ -223,7 +221,6 @@ nav_order: 2
 
   </section>
 
-
   <!-- RESEARCH PERSPECTIVE -->
 
   <section class="research-section research-perspective">
@@ -272,7 +269,6 @@ nav_order: 2
   </section>
 
 </div>
-
 
 <style>
 
