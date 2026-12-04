@@ -108,3 +108,219 @@ footer {
     margin-top: 2.2rem;
   }
 }
+
+/* ==========================================
+   HOMEPAGE — HERO & EDITORIAL SECTIONS
+   ========================================== */
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3.5rem;
+  align-items: center;
+  padding: 5rem 0 4rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.home-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  color: var(--global-theme-color);
+  margin-bottom: 1.5rem;
+}
+
+.home-hero__main h1 {
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 500 !important;
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+  margin: 0 0 1.5rem;
+}
+
+.home-hero__main h1 span {
+  display: block;
+  color: var(--global-theme-color);
+}
+
+.home-role {
+  font-size: 1rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 1.5rem;
+}
+
+.home-intro {
+  max-width: 620px;
+  font-size: 1.08rem;
+  line-height: 1.9;
+  margin-bottom: 2rem;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+.home-button {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: all 0.25s ease;
+}
+
+.home-button--primary {
+  background: var(--global-theme-color);
+  color: white !important;
+}
+
+.home-button--primary:hover {
+  background: var(--global-hover-color);
+  transform: translateY(-2px);
+}
+
+.home-button--secondary {
+  border: 1px solid var(--global-divider-color);
+  color: var(--global-text-color) !important;
+}
+
+.home-button--secondary:hover {
+  border-color: var(--global-theme-color);
+  transform: translateY(-2px);
+}
+
+/* Featured research card */
+
+.home-feature {
+  padding: 2.2rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 16px;
+  background: var(--global-card-bg-color);
+  box-shadow: 0 12px 35px rgba(25, 43, 58, 0.06);
+}
+
+.home-feature__label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--global-theme-color);
+  margin-bottom: 2rem;
+}
+
+.home-feature h2 {
+  font-size: 1.65rem;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0 0 1rem;
+}
+
+.home-feature p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.home-feature a,
+.home-text-link {
+  color: var(--global-theme-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Sections */
+
+.home-section {
+  padding: 4rem 0 1rem;
+}
+
+.home-section h2 {
+  font-size: 2.2rem;
+  font-weight: 500;
+  margin: 0 0 1rem;
+}
+
+.home-section__intro {
+  max-width: 680px;
+  color: var(--global-text-color-light);
+  margin-bottom: 2rem;
+}
+
+/* Interest cards */
+
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.interest-card {
+  padding: 1.6rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  background: var(--global-card-bg-color);
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.interest-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(25, 43, 58, 0.07);
+}
+
+.interest-card > span {
+  font-size: 0.75rem;
+  color: var(--global-theme-color);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.interest-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 1rem 0 0.6rem;
+}
+
+.interest-card p {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* Selected work */
+
+.home-work {
+  padding-bottom: 4rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 3rem 0;
+  }
+
+  .home-hero__main h1 {
+    font-size: 3.2rem;
+  }
+
+  .home-feature {
+    padding: 1.5rem;
+  }
+
+  .interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-section {
+    padding-top: 3rem;
+  }
+
+}
