@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Academic Projects
+title: Projects
 permalink: /projects/
 description: Selected academic work in theoretical physics, mathematics, and related fields.
 nav: true
