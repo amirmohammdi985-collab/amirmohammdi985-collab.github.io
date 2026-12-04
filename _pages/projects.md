@@ -5,8 +5,6 @@ permalink: /projects/
 description: Selected academic work in theoretical physics, mathematics, and related fields.
 nav: true
 nav_order: 3
-display_categories:
-  - work
 horizontal: false
 ---
 
