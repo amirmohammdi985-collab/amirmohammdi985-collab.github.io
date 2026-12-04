@@ -25,11 +25,6 @@ Topics include:
 
 Personal notes, derivations, calculations, and supplementary material developed throughout my studies and independent research.
 
-## Bookshelf
-
-A collection of books that I am currently reading, have read, or plan to study.
-
-[Explore my Bookshelf](/books/)
 
 ## Learning Resources
 
