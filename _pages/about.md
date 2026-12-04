@@ -2,6 +2,10 @@
 layout: about
 title: Home
 permalink: /
+
+nav: true
+nav_order: 1
+
 subtitle: B.Sc. Physics Student · Sharif University of Technology
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
