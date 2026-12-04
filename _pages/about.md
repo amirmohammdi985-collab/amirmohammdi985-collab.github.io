@@ -19,31 +19,135 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an undergraduate Physics student at Sharif University of Technology, Iran, with a strong interest in theoretical and mathematical physics.
+<div class="home-hero">
 
-My academic interests focus on the mathematical foundations of physical theories, particularly differential geometry, gravitation, general relativity, quantum theory, and cosmology. I am especially interested in understanding how mathematical structures describe fundamental physical phenomena and how geometric ideas contribute to our understanding of spacetime and the universe.
+  <div class="home-hero__main">
 
-Through my undergraduate studies, I have developed an interest in exploring the connections between mathematics and fundamental physics, both through formal coursework and independent study.
+    <p class="home-eyebrow">
+      THEORETICAL & MATHEMATICAL PHYSICS
+      <span> / SHARIF UNIVERSITY OF TECHNOLOGY</span>
+    </p>
 
-This website serves as my academic portfolio, documenting selected university projects, technical reports, mathematical investigations, and independent studies. It is intended to provide an overview of my academic interests, the problems I have explored, and the approaches I have used in studying them.
+    <h1>
+      Amirreza
+      <span>Mohammadi</span>
+    </h1>
 
-## Research Interests
+    <p class="home-role">
+      B.Sc. Physics Student · Sharif University of Technology
+    </p>
 
-- Theoretical Physics
-- Mathematical Physics
-- Differential Geometry
-- Gravitation and General Relativity
-- Quantum Theory
-- Cosmology
+    <p class="home-intro">
+      I am interested in the mathematical structures
+      underlying fundamental physical theories, particularly
+      at the intersection of quantum field theory,
+      gravitation, geometry, and cosmology.
+    </p>
 
-## Academic Projects
+    <div class="home-actions">
+      <a href="/research/" class="home-button home-button--primary">
+        Explore Research ↗
+      </a>
 
-My undergraduate coursework has provided opportunities to explore several areas of physics and mathematics through technical projects and written reports.
+      <a href="/projects/" class="home-button home-button--secondary">
+        Selected Projects ↗
+      </a>
+    </div>
 
-Selected projects include work in:
+  </div>
 
-- Electromagnetism II
-- Complex Systems
-- Differential Geometry
+  <aside class="home-feature">
 
-Detailed descriptions and complete reports are available in the Projects section of this website.
+    <p class="home-feature__label">CURRENT RESEARCH / 01</p>
+
+    <h2>
+      The Swampland Program
+      and the Dark Dimension
+    </h2>
+
+    <p>
+      My undergraduate research project explores
+      consistency conditions in quantum gravity,
+      effective field theories, and the possible
+      implications of extra dimensions.
+    </p>
+
+    <a href="/research/">
+      Read Research Overview →
+    </a>
+
+  </aside>
+
+</div>
+
+
+<section class="home-section">
+
+  <p class="home-eyebrow">RESEARCH DIRECTIONS / 02</p>
+
+  <h2>Areas of Interest</h2>
+
+  <p class="home-section__intro">
+    My academic interests span several interconnected
+    areas of theoretical and mathematical physics.
+  </p>
+
+  <div class="interest-grid">
+
+    <article class="interest-card">
+      <span>01</span>
+      <h3>Quantum Field Theory</h3>
+      <p>
+        QFT, QED, renormalization,
+        and effective field theory.
+      </p>
+    </article>
+
+    <article class="interest-card">
+      <span>02</span>
+      <h3>Gravitation & Geometry</h3>
+      <p>
+        General relativity, spacetime geometry,
+        and differential geometry.
+      </p>
+    </article>
+
+    <article class="interest-card">
+      <span>03</span>
+      <h3>Cosmology & Quantum Gravity</h3>
+      <p>
+        The Swampland program, extra dimensions,
+        and fundamental questions in cosmology.
+      </p>
+    </article>
+
+    <article class="interest-card">
+      <span>04</span>
+      <h3>Mathematical Physics</h3>
+      <p>
+        Mathematical structures and geometric
+        foundations of physical theories.
+      </p>
+    </article>
+
+  </div>
+
+</section>
+
+
+<section class="home-section home-work">
+
+  <p class="home-eyebrow">SELECTED ACADEMIC WORK / 03</p>
+
+  <h2>Selected Projects</h2>
+
+  <p class="home-section__intro">
+    A selection of academic projects and investigations
+    developed through coursework and independent study.
+  </p>
+
+  <a href="/projects/" class="home-text-link">
+    Explore all academic projects →
+  </a>
+
+</section>
