@@ -22,4 +22,3 @@ If you are interested in my academic work or share similar interests in theoreti
 
 - **Telegram:** [@Amir_mohammadi_024](https://t.me/Amir_mohammadi_024)
 - **GitHub:** [amirmohammdi985-collab](https://github.com/amirmohammdi985-collab)
-
