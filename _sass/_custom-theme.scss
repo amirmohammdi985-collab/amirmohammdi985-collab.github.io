@@ -1,0 +1,110 @@
+/* ==========================================
+   AMIRREZA MOHAMMADI
+   Academic Portfolio — Visual Identity
+   ========================================== */
+
+/* Light theme */
+:root {
+  --global-bg-color: #F5F4EF;
+  --global-text-color: #192B3A;
+  --global-text-color-light: #657B8A;
+  --global-theme-color: #527C78;
+  --global-hover-color: #365F5B;
+  --global-divider-color: #D8D9D3;
+  --global-card-bg-color: #ECECE5;
+}
+
+/* Dark theme */
+html[data-theme="dark"] {
+  --global-bg-color: #151F27;
+  --global-text-color: #E8EEE9;
+  --global-text-color-light: #A7B5BB;
+  --global-theme-color: #9BBCAF;
+  --global-hover-color: #C1D8CE;
+  --global-divider-color: #35444B;
+  --global-card-bg-color: #202D35;
+}
+
+/* Global typography */
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  line-height: 1.75;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+h2 {
+  margin-top: 3rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Links */
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* Navigation */
+#navbar,
+.navbar {
+  border-bottom: 1px solid var(--global-divider-color);
+  backdrop-filter: blur(12px);
+}
+
+/* Cards */
+.card,
+.project-card {
+  border-radius: 14px;
+  border: 1px solid var(--global-divider-color);
+  background: var(--global-card-bg-color);
+  box-shadow: 0 5px 22px rgba(25, 43, 58, 0.045);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover,
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(25, 43, 58, 0.09);
+}
+
+/* Separators */
+hr {
+  border-color: var(--global-divider-color);
+  opacity: 0.8;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+/* Text selection */
+::selection {
+  background: #527C78;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.7rem;
+  }
+
+  h2 {
+    margin-top: 2.2rem;
+  }
+}
