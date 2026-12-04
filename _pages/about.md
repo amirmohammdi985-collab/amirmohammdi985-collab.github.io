@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: Home
 permalink: /
 subtitle: B.Sc. Physics Student · Sharif University of Technology
 
