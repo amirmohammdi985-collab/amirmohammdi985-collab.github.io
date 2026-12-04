@@ -3,7 +3,6 @@ cv:
   label: Undergraduate Physics Student
   email: amirmohammdi985@gmail.com
   location: Tehran, Iran
-
   summary: >-
     Undergraduate physics student at Sharif University of Technology,
     interested in uncovering the fundamental principles and mathematical
@@ -12,13 +11,10 @@ cv:
     mirror symmetry and geometry, gravitation, and cosmology, with a broader
     aim of understanding how fundamental physical principles account for
     phenomena across different scales.
-
   social_networks:
     - network: GitHub
       username: amirmohammdi985-collab
-
   sections:
-
     Education:
       - institution: Sharif University of Technology
         location: Tehran, Iran
@@ -40,14 +36,12 @@ cv:
             Graduate-level coursework: Advanced Quantum Mechanics,
             Advanced Thermodynamics and Statistical Mechanics,
             and Advanced Mathematical Physics.
-
       - institution: Roozbeh High School
         location: Zanjan, Iran
         area: Experimental Sciences
         studyType: High School Diploma
         start_date: "2020-09"
         end_date: "2023-06"
-
     Research Experience:
       - bullet: >-
           **The Swampland Program and the Dark Dimension** — Undergraduate
@@ -55,30 +49,25 @@ cv:
           of Technology. Supervisor: Prof. Amin Faraji Astaneh.
           Investigating quantum-gravity consistency conditions, the
           Swampland Distance Conjecture, and the Dark Dimension scenario.
-
       - bullet: >-
           **Mirror Symmetry** — Undergraduate research project.
           Supervisor: Prof. Alireza Bahraini.
           Studying Calabi–Yau mirror symmetry, N = (2, 2) supersymmetric
           sigma models, T-duality, and gauged linear sigma models.
-
     Independent Academic Preparation:
       - label: Quantum Field Theory and Effective Field Theory
         details: >-
           Self-directed study of quantum field theory and effective field
           theory, including MIT OCW 8.323 and selected reading from
           Schwartz and Burgess.
-
       - label: String Theory and Supersymmetry
         details: >-
           Independent study using Zwiebach and Polchinski, with an interest
           in string theory, supersymmetry, and conformal field theory.
-
       - label: Mathematical Foundations
         details: >-
           Independent study in topology, differential and algebraic geometry,
           complex and functional analysis, and abstract algebra.
-
     Projects:
       - name: What Is Entropy in Stochastic Thermodynamics?
         summary: >-
@@ -95,7 +84,6 @@ cv:
           - >-
             Discusses applications to ageing random walks, growing networks,
             and black-hole thermodynamics.
-
       - name: Radiating Systems — Antenna and Radar
         summary: >-
           Course project in Electromagnetism II, Department of Physics,
@@ -114,7 +102,6 @@ cv:
           - >-
             Includes numerical evaluation of radiation integrals using
             Python and Simpson's rule.
-
       - name: Existence of a Solution to the Planar Isoperimetric Problem
         summary: >-
           Mathematical project developing compactness-based proofs
@@ -126,27 +113,22 @@ cv:
           - >-
             Develops a convex-geometric approach using support functions,
             the Blaschke selection theorem, and Hausdorff convergence.
-
     Skills:
       - name: Scientific Computing
         keywords: "Python, Wolfram Mathematica, MATLAB"
-
       - name: Scientific Writing
         keywords: "LaTeX"
-
     Languages:
       - name: Persian
         summary: Native
-
       - name: Turkish
         summary: Native
-
       - name: English
         summary: Fluent (self-assessed)
-
     Interests:
       - name: Fundamental Theoretical and Mathematical Physics
         keywords: >-
           Fundamental laws of nature, Quantum Field Theory, Quantum Gravity,
           String Theory, Swampland Program, Dualities, Mirror Symmetry,
           Geometry, Gravitation, Cosmology
+
