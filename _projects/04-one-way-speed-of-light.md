@@ -28,7 +28,7 @@ category: work
 
 ## Overview
 
-The speed of light is one of the fundamental constants of modern physics, with its value fixed at exactly \(299,792,458\ \mathrm{m/s}\) in the SI system. Yet an important conceptual question remains: what does it mean to measure the speed of light in a single direction?
+The speed of light is one of the fundamental constants of modern physics, with its value fixed at exactly \\(299,792,458\ \mathrm{m/s}\\) in the SI system. Yet an important conceptual question remains: what does it mean to measure the speed of light in a single direction?
 
 This project investigates whether the one-way speed of light is an independently measurable physical quantity or whether its value depends on a convention for synchronizing spatially separated clocks.
 
@@ -55,19 +55,19 @@ These considerations motivate the central question of the report: is the difficu
 
 The second part examines Einstein's 1905 treatment of simultaneity and its role in defining a common time coordinate for spatially separated observers.
 
-Einstein recognized that comparing the times of events at different locations requires an additional convention. In particular, the time required for light to travel from point \(A\) to point \(B\) is taken to be equal to the time required for its return from \(B\) to \(A\).
+Einstein recognized that comparing the times of events at different locations requires an additional convention. In particular, the time required for light to travel from point \\(A\\) to point \\(B\\) is taken to be equal to the time required for its return from \\(B\\) to \\(A\\).
 
-Consider two clocks located at \(A\) and \(B\). A light signal is emitted from \(A\), reflected at \(B\), and received back at \(A\). If the corresponding clock readings are \(t_A\), \(t_B\), and \(t'_A\), Einstein synchronization requires
+Consider two clocks located at \\(A\\) and \\(B\\). A light signal is emitted from \\(A\\), reflected at \\(B\\), and received back at \\(A\\). If the corresponding clock readings are \\(t_A\\), \\(t_B\\), and \\(t'_A\\), Einstein synchronization requires
 
-\[
+$$
 t_B-t_A=t'_A-t_B.
-\]
+$$
 
 This convention assigns equal propagation times to the two directions and establishes the standard isotropic one-way speed of light in an inertial frame.
 
 An important distinction emphasized in the report is that Einstein synchronization is introduced as a definition of distant simultaneity rather than an independently testable hypothesis about the physical behavior of light.
 
-The analysis further discusses how experimentally testable predictions of special relativity remain independent of the synchronization convention, provided that the round-trip speed of light remains \(c\).
+The analysis further discusses how experimentally testable predictions of special relativity remain independent of the synchronization convention, provided that the round-trip speed of light remains \\(c\\).
 
 ## Reichenbach Synchronization and Anisotropic One-Way Light Speed
 
@@ -83,7 +83,7 @@ Suppose Mission Control on Earth sends a light signal to an astronaut on Mars. T
 
 Under Einstein synchronization, the astronaut assumes that the signal takes ten minutes to arrive and sets the Martian clock accordingly. The reply is then sent under the same synchronization convention.
 
-Now consider an alternative assignment in which the Earth-to-Mars one-way speed is \(c/2\), while the Mars-to-Earth speed is infinite. In this hypothetical description, the outward journey takes twenty minutes and the return journey is instantaneous.
+Now consider an alternative assignment in which the Earth-to-Mars one-way speed is \\(c/2\\), while the Mars-to-Earth speed is infinite. In this hypothetical description, the outward journey takes twenty minutes and the return journey is instantaneous.
 
 Despite the different assignment of propagation times, the same round-trip interval is obtained. The example illustrates how different synchronization conventions can lead to different descriptions of distant simultaneity without changing the round-trip observations.
 
