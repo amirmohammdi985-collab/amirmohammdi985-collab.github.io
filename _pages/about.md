@@ -38,17 +38,18 @@ latest_posts:
     </p>
 
     <p class="home-intro">
-      I am interested in the mathematical structures
-      underlying fundamental physical theories, particularly
-      at the intersection of quantum field theory,
-      gravitation, geometry, and cosmology.
+      I am interested in the fundamental principles underlying
+      physical theories and the mathematical structures through
+      which they are expressed. My main interests are quantum
+      field theory, quantum gravity, and string theory,
+      particularly the roles of geometry and dualities in the
+      search for a unified description of nature.
     </p>
 
     <div class="home-actions">
       <a href="/research/" class="home-button home-button--primary">
         Explore Research ↗
       </a>
-
       <a href="/projects/" class="home-button home-button--secondary">
         Selected Projects ↗
       </a>
@@ -66,10 +67,15 @@ latest_posts:
     </h2>
 
     <p>
-      My undergraduate research project explores
-      consistency conditions in quantum gravity,
-      effective field theories, and the possible
-      implications of extra dimensions.
+      My undergraduate research project, supervised by
+      Prof. Amin Faraji Astaneh, examines the Swampland
+      Program and the Dark Dimension scenario. I am
+      interested in how quantum-gravity consistency
+      conditions constrain low-energy effective field
+      theories, and how the Dark Dimension proposal
+      relates the small dark-energy scale to an extra
+      dimension of approximately micron size and a
+      tower of light states.
     </p>
 
     <a href="/research/">
@@ -87,8 +93,9 @@ latest_posts:
   <h2>Areas of Interest</h2>
 
   <p class="home-section__intro">
-    My academic interests span several interconnected
-    areas of theoretical and mathematical physics.
+    These directions are connected by a common interest
+    in how quantum principles, mathematical consistency,
+    and geometry shape our understanding of fundamental physics.
   </p>
 
   <div class="interest-grid">
@@ -97,35 +104,60 @@ latest_posts:
       <span>01</span>
       <h3>Quantum Field Theory</h3>
       <p>
-        QFT, QED, renormalization,
-        and effective field theory.
+        Quantum field theory, QED, renormalization, and
+        effective field theory, with particular interest
+        in the mathematical foundations and consistency
+        of field theories.
       </p>
     </article>
 
     <article class="interest-card">
       <span>02</span>
-      <h3>Gravitation & Geometry</h3>
+      <h3>Gravitation & Spacetime</h3>
       <p>
-        General relativity, spacetime geometry,
-        and differential geometry.
+        General relativity, spacetime geometry, and
+        differential-geometric methods in gravitational
+        physics.
       </p>
     </article>
 
     <article class="interest-card">
       <span>03</span>
-      <h3>Cosmology & Quantum Gravity</h3>
+      <h3>Quantum Gravity & String Theory</h3>
       <p>
-        The Swampland program, extra dimensions,
-        and fundamental questions in cosmology.
+        Consistent descriptions of gravity at high energies,
+        the unification of fundamental interactions, and
+        the role of extra dimensions.
       </p>
     </article>
 
     <article class="interest-card">
       <span>04</span>
+      <h3>Cosmology & the Swampland</h3>
+      <p>
+        Quantum-gravity constraints on effective theories
+        and their possible implications for extra dimensions,
+        dark energy, and cosmology.
+      </p>
+    </article>
+
+    <article class="interest-card">
+      <span>05</span>
+      <h3>Dualities & Mirror Symmetry</h3>
+      <p>
+        T- and S-duality, AdS/CFT, and mirror symmetry,
+        particularly the connections between distinct
+        geometrical descriptions and equivalent physical theories.
+      </p>
+    </article>
+
+    <article class="interest-card">
+      <span>06</span>
       <h3>Mathematical Physics</h3>
       <p>
-        Mathematical structures and geometric
-        foundations of physical theories.
+        Geometry, topology, group theory, and the
+        mathematical structures underlying quantum
+        field theory and string theory.
       </p>
     </article>
 
