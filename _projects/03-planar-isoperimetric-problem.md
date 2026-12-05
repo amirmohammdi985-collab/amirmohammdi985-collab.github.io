@@ -1,7 +1,17 @@
 ---
 layout: page
 title: "Existence of a Solution to the Planar Isoperimetric Problem"
-description: "Two compactness-based proofs of existence for the planar isoperimetric problem."
+description: >-
+  This project investigates the existence of an
+  area-maximizing planar Jordan curve with prescribed
+  length through two complementary compactness
+  approaches. The first develops a direct method using
+  normalized arc-length parametrizations, the
+  Arzela-Ascoli theorem, convexification, and rescaling.
+  The second establishes compactness through support
+  functions and the Hausdorff metric, deriving the
+  Blaschke selection theorem and proving the continuity
+  of area and perimeter under Hausdorff convergence.
 importance: 3
 category: work
 ---
