@@ -1,7 +1,19 @@
 ---
 layout: page
 title: "Radiating Systems: Antenna and Radar"
-description: "A study of electromagnetic radiation, antenna theory, and radar detection."
+description: >-
+  This project explores the physics of radiating
+  electromagnetic systems, connecting Maxwell's
+  equations and retarded potentials to antenna
+  radiation and radar operation. It examines radiation
+  zones, linear and loop antennas, dipole radiation,
+  and radiation resistance, before developing the
+  radar range equation. Receiver thermal noise, noise
+  figure, signal-to-noise ratio, and detection and
+  false-alarm probabilities are also investigated.
+  Numerical Python routines using Simpson's rule are
+  included to evaluate radiated power and radiation
+  resistance.
 importance: 2
 category: work
 ---
