@@ -1,0 +1,153 @@
+cv:
+  name: Amirreza Mohammadi
+  headline: Undergraduate Physics Student
+  email: amirmohammdi985@gmail.com
+  location: Tehran, Iran
+  website: https://amirmohammdi985-collab.github.io/
+
+  social_networks:
+    - network: GitHub
+      username: amirmohammdi985-collab
+
+  sections:
+    Summary:
+      - >-
+        Undergraduate physics student at Sharif University of Technology,
+        interested in uncovering the fundamental principles and mathematical
+        structures underlying the laws of nature. Research interests include
+        quantum field theory, quantum gravity, string theory and dualities,
+        mirror symmetry and geometry, gravitation, and cosmology, with a broader
+        aim of understanding how fundamental physical principles account for
+        phenomena across different scales.
+
+    Education:
+      - institution: Sharif University of Technology
+        area: Physics
+        degree: Bachelor of Science
+        location: Tehran, Iran
+        start_date: "2023-09"
+        end_date: present
+        highlights:
+          - "Undergraduate degree in Physics (in progress)."
+          - >-
+            Theoretical physics: Analytical Mechanics I–II, Quantum Mechanics
+            I–II, Electromagnetism I–II, Thermodynamics and Statistical
+            Mechanics I–II, Special and General Relativity, Cosmology,
+            and Elementary Fundamental Particles.
+          - >-
+            Mathematics: Mathematical Physics I–II, Group and Representation
+            Theory, Differential Geometry, Algebra I, and Complex Analysis I.
+          - >-
+            Graduate-level coursework: Advanced Quantum Mechanics,
+            Advanced Thermodynamics and Statistical Mechanics,
+            and Advanced Mathematical Physics.
+
+      - institution: Roozbeh High School
+        area: Experimental Sciences
+        degree: High School Diploma
+        location: Zanjan, Iran
+        start_date: "2020-09"
+        end_date: "2023-06"
+
+    Research Experience:
+      - name: The Swampland Program and the Dark Dimension
+        summary: >-
+          Undergraduate research project at the Department of Physics,
+          Sharif University of Technology. Supervisor: Prof. Amin Faraji Astaneh.
+        highlights:
+          - >-
+            Investigating quantum-gravity consistency conditions,
+            the Swampland Distance Conjecture, and the Dark Dimension scenario.
+
+      - name: Mirror Symmetry
+        summary: >-
+          Undergraduate research project. Supervisor: Prof. Alireza Bahraini.
+        highlights:
+          - >-
+            Studying Calabi–Yau mirror symmetry, N = (2, 2) supersymmetric
+            sigma models, T-duality, and gauged linear sigma models.
+
+    Independent Academic Preparation:
+      - name: Quantum Field Theory and Effective Field Theory
+        summary: >-
+          Self-directed study of quantum field theory and effective field
+          theory, including MIT OCW 8.323 and selected reading from
+          Schwartz and Burgess.
+
+      - name: String Theory and Supersymmetry
+        summary: >-
+          Independent study using Zwiebach and Polchinski, with an interest
+          in string theory, supersymmetry, and conformal field theory.
+
+      - name: Mathematical Foundations
+        summary: >-
+          Independent study in topology, differential and algebraic geometry,
+          complex and functional analysis, and abstract algebra.
+
+    Projects:
+      - name: What Is Entropy in Stochastic Thermodynamics?
+        summary: >-
+          Collaborative project in complex systems examining the foundations
+          of entropy through the Shannon–Khinchin axioms and generalized entropy.
+        highlights:
+          - >-
+            Examines the Shannon–Khinchin axioms and the uniqueness of
+            Boltzmann–Gibbs–Shannon entropy.
+          - >-
+            Studies generalized (c,d)-entropy in non-ergodic systems and
+            its relation to power-law and stretched-exponential distributions.
+          - >-
+            Discusses applications to ageing random walks, growing networks,
+            and black-hole thermodynamics.
+
+      - name: Radiating Systems — Antenna and Radar
+        summary: >-
+          Course project in Electromagnetism II, Department of Physics,
+          Sharif University of Technology.
+        highlights:
+          - >-
+            Studies electromagnetic radiation from time-dependent charge
+            and current distributions using Maxwell's equations,
+            electromagnetic potentials, and retarded potentials.
+          - >-
+            Analyzes antenna radiation patterns, far-field radiation,
+            linear dipole antennas, and loop antennas.
+          - >-
+            Examines radar range equations, receiver thermal noise,
+            signal-to-noise ratio, and detection probabilities.
+          - >-
+            Includes numerical evaluation of radiation integrals using
+            Python and Simpson's rule.
+
+      - name: Existence of a Solution to the Planar Isoperimetric Problem
+        summary: >-
+          Mathematical project developing compactness-based proofs
+          of existence for the planar isoperimetric problem.
+        highlights:
+          - >-
+            Develops a direct argument using parametrized curves,
+            convex hulls, and the Arzelà–Ascoli theorem.
+          - >-
+            Develops a convex-geometric approach using support functions,
+            the Blaschke selection theorem, and Hausdorff convergence.
+
+    Skills:
+      - label: Scientific Computing
+        details: Python, Wolfram Mathematica, MATLAB
+      - label: Scientific Writing
+        details: LaTeX
+
+    Languages:
+      - label: Persian
+        details: Native
+      - label: Turkish
+        details: Native
+      - label: English
+        details: Fluent (self-assessed)
+
+    Interests:
+      - label: Fundamental Theoretical and Mathematical Physics
+        details: >-
+          Fundamental laws of nature, Quantum Field Theory, Quantum Gravity,
+          String Theory, Swampland Program, Dualities, Mirror Symmetry,
+          Geometry, Gravitation, Cosmology

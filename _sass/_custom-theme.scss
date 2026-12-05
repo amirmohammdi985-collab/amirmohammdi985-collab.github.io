@@ -1,0 +1,454 @@
+/* ==========================================
+   AMIRREZA MOHAMMADI
+   Academic Portfolio — Visual Identity
+   ========================================== */
+
+/* Light theme */
+:root {
+  --global-bg-color: #f5f4ef;
+  --global-text-color: #192b3a;
+  --global-text-color-light: #657b8a;
+  --global-theme-color: #527c78;
+  --global-hover-color: #365f5b;
+  --global-divider-color: #d8d9d3;
+  --global-card-bg-color: #ecece5;
+}
+
+/* Dark theme */
+html[data-theme="dark"] {
+  --global-bg-color: #151f27;
+  --global-text-color: #e8eee9;
+  --global-text-color-light: #a7b5bb;
+  --global-theme-color: #9bbcaf;
+  --global-hover-color: #c1d8ce;
+  --global-divider-color: #35444b;
+  --global-card-bg-color: #202d35;
+}
+
+/* Global typography */
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  line-height: 1.75;
+  letter-spacing: -0.01em;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+h2 {
+  margin-top: 3rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Links */
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* Navigation */
+#navbar,
+.navbar {
+  border-bottom: 1px solid var(--global-divider-color);
+  backdrop-filter: blur(12px);
+}
+
+/* Cards */
+.card,
+.project-card {
+  border-radius: 14px;
+  border: 1px solid var(--global-divider-color);
+  background: var(--global-card-bg-color);
+  box-shadow: 0 5px 22px rgba(25, 43, 58, 0.045);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card:hover,
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(25, 43, 58, 0.09);
+}
+
+/* Separators */
+hr {
+  border-color: var(--global-divider-color);
+  opacity: 0.8;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+/* Text selection */
+::selection {
+  background: #527c78;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.7rem;
+  }
+
+  h2 {
+    margin-top: 2.2rem;
+  }
+}
+
+/* ==========================================
+   HOMEPAGE — HERO & EDITORIAL SECTIONS
+   ========================================== */
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3.5rem;
+  align-items: center;
+  padding: 5rem 0 4rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.home-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  color: var(--global-theme-color);
+  margin-bottom: 1.5rem;
+}
+
+.home-hero__main h1 {
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 500 !important;
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+  margin: 0 0 1.5rem;
+}
+
+.home-hero__main h1 span {
+  display: block;
+  color: var(--global-theme-color);
+}
+
+.home-role {
+  font-size: 1rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 1.5rem;
+}
+
+.home-intro {
+  max-width: 620px;
+  font-size: 1.08rem;
+  line-height: 1.9;
+  margin-bottom: 2rem;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+.home-button {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: all 0.25s ease;
+}
+
+.home-button--primary {
+  background: var(--global-theme-color);
+  color: white !important;
+}
+
+.home-button--primary:hover {
+  background: var(--global-hover-color);
+  transform: translateY(-2px);
+}
+
+.home-button--secondary {
+  border: 1px solid var(--global-divider-color);
+  color: var(--global-text-color) !important;
+}
+
+.home-button--secondary:hover {
+  border-color: var(--global-theme-color);
+  transform: translateY(-2px);
+}
+
+/* Featured research card */
+
+.home-feature {
+  padding: 2.2rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 16px;
+  background: var(--global-card-bg-color);
+  box-shadow: 0 12px 35px rgba(25, 43, 58, 0.06);
+}
+
+.home-feature__label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--global-theme-color);
+  margin-bottom: 2rem;
+}
+
+.home-feature h2 {
+  font-size: 1.65rem;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0 0 1rem;
+}
+
+.home-feature p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.home-feature a,
+.home-text-link {
+  color: var(--global-theme-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Sections */
+
+.home-section {
+  padding: 4rem 0 1rem;
+}
+
+.home-section h2 {
+  font-size: 2.2rem;
+  font-weight: 500;
+  margin: 0 0 1rem;
+}
+
+.home-section__intro {
+  max-width: 680px;
+  color: var(--global-text-color-light);
+  margin-bottom: 2rem;
+}
+
+/* Interest cards */
+
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.interest-card {
+  padding: 1.6rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  background: var(--global-card-bg-color);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.interest-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(25, 43, 58, 0.07);
+}
+
+.interest-card > span {
+  font-size: 0.75rem;
+  color: var(--global-theme-color);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.interest-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 1rem 0 0.6rem;
+}
+
+.interest-card p {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* Selected work */
+
+.home-work {
+  padding-bottom: 4rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 3rem 0;
+  }
+
+  .home-hero__main h1 {
+    font-size: 3.2rem;
+  }
+
+  .home-feature {
+    padding: 1.5rem;
+  }
+
+  .interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-section {
+    padding-top: 3rem;
+  }
+}
+
+/* ==========================================
+   PROJECTS — PREMIUM ACADEMIC CARDS
+   ========================================== */
+
+/* Grid spacing */
+.projects .row {
+  row-gap: 1.4rem;
+}
+
+/* Make the entire card clickable */
+.projects .row > .col > a {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Main card */
+.projects .row > .col > a > .card {
+  position: relative;
+  height: 100%;
+  min-height: 280px;
+  overflow: hidden;
+
+  border: 1px solid var(--global-divider-color);
+  border-radius: 18px;
+  background: var(--global-card-bg-color);
+
+  box-shadow: 0 4px 16px rgba(25, 43, 58, 0.035);
+
+  transform: translateY(0);
+
+  transition:
+    transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+/* Subtle accent line */
+.projects .row > .col > a > .card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 1.6rem;
+
+  width: 40px;
+  height: 3px;
+
+  border-radius: 0 0 3px 3px;
+  background: var(--global-theme-color);
+  opacity: 0.65;
+
+  transition:
+    width 0.28s ease,
+    opacity 0.28s ease;
+}
+
+/* Card content */
+.projects .card .card-body {
+  position: relative;
+  z-index: 1;
+  padding: 1.75rem;
+}
+
+/* Project titles */
+.projects .card .card-title,
+.projects .card .card-body h2,
+.projects .card .card-body h3 {
+  color: var(--global-text-color);
+
+  font-size: clamp(1.25rem, 1.6vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.32;
+  letter-spacing: -0.035em;
+
+  margin-bottom: 1rem;
+  transition: color 0.25s ease;
+}
+
+/* Project descriptions */
+.projects .card .card-text,
+.projects .card .card-body p {
+  color: var(--global-text-color-light);
+  font-size: 0.96rem;
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+/* Hover interaction */
+.projects .row > .col > a:hover > .card,
+.projects .row > .col > a:focus-visible > .card {
+  transform: translateY(-5px);
+
+  border-color: var(--global-theme-color);
+
+  box-shadow:
+    0 16px 36px rgba(25, 43, 58, 0.1),
+    0 4px 12px rgba(25, 43, 58, 0.04);
+}
+
+/* Accent animation */
+.projects .row > .col > a:hover > .card::before {
+  width: 64px;
+  opacity: 1;
+}
+
+/* Keyboard accessibility */
+.projects .row > .col > a:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 4px;
+  border-radius: 18px;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .projects .row > .col > a > .card {
+    transition: none;
+  }
+
+  .projects .row > .col > a:hover > .card {
+    transform: none;
+  }
+}
