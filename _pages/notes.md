@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Notes & Resources
+title: Problem Sets
 permalink: /notes/
 description: Lecture notes, technical notes, books, and learning resources in theoretical and mathematical physics.
 nav: true
