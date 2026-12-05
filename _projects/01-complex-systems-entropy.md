@@ -1,7 +1,17 @@
 ---
 layout: page
 title: "What Is Entropy in Stochastic Thermodynamics?"
-description: "A study of entropy in complex stochastic systems through the Shannon–Khinchin axioms and generalized entropy."
+description: >-
+  This project revisits the foundations of entropy in
+  stochastic thermodynamics through the Shannon-Khinchin
+  axioms. It explains why the Boltzmann-Gibbs-Shannon
+  entropy emerges for ergodic systems, then examines
+  non-ergodic, history-dependent systems in which the
+  composition axiom fails. A two-parameter (c, d) entropy
+  classification is developed from phase-space scaling
+  and connected to power-law and stretched-exponential
+  distributions, with examples including ageing random
+  walks, growing networks, and black-hole thermodynamics.
 importance: 1
 category: work
 ---
