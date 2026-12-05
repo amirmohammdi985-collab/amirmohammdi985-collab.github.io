@@ -29,9 +29,9 @@ Entropy is a central concept in statistical mechanics, information theory, and s
 
 This project revisits the foundations of entropy through the Shannon-Khinchin axioms. It examines the uniqueness theorem establishing the Boltzmann-Gibbs-Shannon (BGS) entropy under the four axioms of continuity, maximality, expansibility, and composition. For simple ergodic systems, the Boltzmann, Shannon, and maximum-entropy formulations converge to the same classical functional.
 
-The central question is what happens when the composition axiom (SK4) is no longer satisfied. Focusing on non-ergodic systems that retain the first three axioms, the report develops a generalized trace-form entropy framework characterized by two scaling exponents, \(c\) and \(d\). These exponents emerge from the asymptotic behavior of the entropy kernel and the scaling properties of the accessible phase-space volume.
+The central question is what happens when the composition axiom (SK4) is no longer satisfied. Focusing on non-ergodic systems that retain the first three axioms, the report develops a generalized trace-form entropy framework characterized by two scaling exponents, \\(c\\) and \\(d\\). These exponents emerge from the asymptotic behavior of the entropy kernel and the scaling properties of the accessible phase-space volume.
 
-The resulting \((c,d)\) classification provides a unified framework for several generalized entropy functionals, including Tsallis and Anteneodo-Plastino entropies. It also explains the emergence of power-law and stretched-exponential distributions in complex stochastic processes.
+The resulting \\((c,d)\\) classification provides a unified framework for several generalized entropy functionals, including Tsallis and Anteneodo-Plastino entropies. It also explains the emergence of power-law and stretched-exponential distributions in complex stochastic processes.
 
 Finally, the framework is examined through examples involving ageing random walks, growing networks, and black-hole thermodynamics, followed by a discussion of its implications for non-equilibrium fluctuation relations, maximum-caliber inference, and information-theoretic descriptions of history-dependent systems.
 
@@ -42,27 +42,27 @@ The report develops its argument through several interconnected mathematical and
 - **Shannon-Khinchin axioms:** The four consistency conditions underlying the classical entropy functional and the uniqueness of the BGS formulation.
 - **Ergodicity and non-ergodicity:** The relationship between the composition axiom, statistical independence, and the breakdown of classical entropy descriptions in complex systems.
 - **Generalized trace-form entropy:** The construction of entropy functionals satisfying SK1-SK3 while relaxing the composition axiom SK4.
-- **Scaling exponents:** The derivation of the two-parameter classification \((c,d)\) from the asymptotic scaling behavior of entropy.
+- **Scaling exponents:** The derivation of the two-parameter classification \\((c,d)\\) from the asymptotic scaling behavior of entropy.
 - **Phase-space growth:** The relationship between the number of accessible microstates, system size, and the extensivity of generalized entropy.
 
 ## Generalized Entropy and the (c, d) Classification
 
 For a trace-form entropy of the form
 
-\[
-S_g[p] = \sum_{i=1}^{W} g(p_i),
-\]
+$$
+S_g[p] = \sum_{i=1}^{W} g(p_i)
+$$
 
 the report investigates how the asymptotic behavior of the entropy kernel determines the scaling properties of the corresponding entropy.
 
-Two independent scaling relations introduce the exponents \(c\) and \(d\), which characterize universality classes of complex statistical systems. In particular, the asymptotic behavior can be expressed as
+Two independent scaling relations introduce the exponents \\(c\\) and \\(d\\), which characterize universality classes of complex statistical systems. In particular, the asymptotic behavior can be expressed as
 
-\[
+$$
 S_g(W) \sim A W^{1-c}(\log W)^d,
 \qquad W \to \infty.
-\]
+$$
 
-The report further establishes how these exponents can be determined from the growth of the accessible phase-space volume \(W(N)\), when the thermodynamic extensivity condition is imposed.
+The report further establishes how these exponents can be determined from the growth of the accessible phase-space volume \\(W(N)\\), when the thermodynamic extensivity condition is imposed.
 
 This framework provides a systematic connection between the microscopic growth of accessible states and the macroscopic form of entropy.
 
@@ -70,9 +70,9 @@ This framework provides a systematic connection between the microscopic growth o
 
 The generalized classification encompasses several important entropy functionals:
 
-- **Boltzmann-Gibbs-Shannon entropy:** Recovered for \(c=1\) and \(d=1\).
-- **Tsallis entropy:** Corresponding to \(c=q\) and \(d=0\), associated with power-law distributions.
-- **Anteneodo-Plastino entropy:** Corresponding to \(c=1\) and \(d>0\), associated with stretched-exponential distributions.
+- **Boltzmann-Gibbs-Shannon entropy:** Recovered for \\(c=1\\) and \\(d=1\\).
+- **Tsallis entropy:** Corresponding to \\(c=q\\) and \\(d=0\\), associated with power-law distributions.
+- **Anteneodo-Plastino entropy:** Corresponding to \\(c=1\\) and \\(d>0\\), associated with stretched-exponential distributions.
 
 These cases illustrate how distinct entropy formulations can be understood within a common asymptotic classification.
 
@@ -99,7 +99,7 @@ The generalized entropy framework has several implications for the description o
 - **Fluctuation Theorems:** The possible need to reformulate fluctuation relations for non-ergodic and history-dependent processes.
 - **Maximum Caliber:** Extending time-dependent maximum-entropy methods to path-dependent observables and non-exponential probability weights.
 - **Work and Heat:** Examining the relationship between thermodynamic state functions and generalized entropy in non-ergodic systems.
-- **Information Theory:** Generalizing relative entropy and maximum-entropy inference to descriptions involving the \((c,d)\) classification.
+- **Information Theory:** Generalizing relative entropy and maximum-entropy inference to descriptions involving the \\((c,d)\\) classification.
 
 ## Topics Covered
 
@@ -107,7 +107,7 @@ The generalized entropy framework has several implications for the description o
 - Boltzmann-Gibbs-Shannon entropy
 - Ergodicity and non-ergodic stochastic systems
 - Generalized trace-form entropy functionals
-- Two-parameter \((c,d)\) scaling classification
+- Two-parameter \\((c,d)\\) scaling classification
 - Phase-space volume and thermodynamic extensivity
 - Tsallis and Anteneodo-Plastino entropies
 - Power-law and stretched-exponential distributions
