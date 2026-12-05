@@ -15,19 +15,26 @@ nav_order: 2
 
     <div class="research-intro__main">
 
-      <p class="research-eyebrow">RESEARCH PROFILE / THEORETICAL PHYSICS</p>
+      <p class="research-eyebrow">
+        RESEARCH PROFILE / THEORETICAL PHYSICS
+      </p>
 
       <p class="research-lead">
-        Exploring the mathematical structures and consistency
-        principles underlying fundamental physical theories.
+        Exploring the mathematical structures, dualities,
+        and consistency principles underlying fundamental
+        physical theories.
       </p>
 
       <p class="research-description">
-        My interests lie at the intersection of quantum field theory,
-        gravitation, geometry, and cosmology. I am particularly
-        interested in how mathematical structures shape our
-        understanding of fundamental physics, and how different
-        theoretical frameworks connect to one another.
+        My interests are centered on the search for a
+        consistent and unified description of nature.
+        I am particularly drawn to string theory, quantum
+        gravity, and the ways in which dualities connect
+        apparently different physical theories and
+        geometrical spaces. More broadly, I want to
+        understand how mathematical structures and
+        consistency conditions shape the theories that
+        can describe fundamental physics.
       </p>
 
     </div>
@@ -43,35 +50,41 @@ nav_order: 2
 
       <div class="research-profile__item">
         <span>02</span>
-        <p>Gravitation & Geometry</p>
+        <p>Quantum Gravity & String Theory</p>
       </div>
 
       <div class="research-profile__item">
         <span>03</span>
-        <p>Quantum Gravity</p>
+        <p>Dualities & Mirror Symmetry</p>
       </div>
 
       <div class="research-profile__item">
         <span>04</span>
-        <p>Cosmology</p>
+        <p>Mathematical Physics & Geometry</p>
       </div>
 
     </aside>
 
   </section>
 
+
   <!-- CURRENT RESEARCH -->
 
   <section class="research-section">
 
     <div class="research-heading">
+
       <p class="research-eyebrow">01 / ONGOING WORK</p>
+
       <h2>Current Research</h2>
+
       <p>
-        My current undergraduate research project focuses on
-        questions at the intersection of quantum gravity,
-        effective field theory, and extra-dimensional physics.
+        My current undergraduate research project,
+        supervised by Prof. Amin Faraji Astaneh, lies
+        at the intersection of quantum gravity, effective
+        field theory, and cosmology.
       </p>
+
     </div>
 
     <article class="research-project">
@@ -79,6 +92,7 @@ nav_order: 2
       <div class="research-project__top">
 
         <div>
+
           <p class="research-project__category">
             UNDERGRADUATE RESEARCH PROJECT
           </p>
@@ -87,6 +101,7 @@ nav_order: 2
             The Swampland Program
             <span>and the Dark Dimension</span>
           </h3>
+
         </div>
 
         <span class="research-status">
@@ -96,18 +111,24 @@ nav_order: 2
       </div>
 
       <p class="research-project__description">
-        This project explores the Swampland Program and the
-        Dark Dimension scenario, with an emphasis on the
-        consistency conditions that quantum gravity imposes
-        on low-energy effective field theories.
+        The Swampland Program asks which low-energy
+        effective field theories can be completed to a
+        consistent theory of quantum gravity. The Dark
+        Dimension scenario applies this perspective to
+        dark energy, relating its extremely small scale
+        to an extra dimension of approximately a micron
+        and a tower of light states.
       </p>
 
       <p class="research-project__description">
-        A central motivation is to understand how principles
-        of quantum gravity constrain the space of possible
-        effective theories, and how extra-dimensional
-        scenarios may influence our understanding of
-        fundamental physics and cosmology.
+        At present, this project is in its literature-review
+        stage. I have studied the background of extra
+        dimensions, effective field theory, and the
+        cosmological constant problem, and am working
+        toward the scenario's cosmological and observational
+        implications. The project has made concrete for me
+        how a question about dark energy can lead directly
+        to questions about the structure of quantum gravity.
       </p>
 
       <div class="research-project__details">
@@ -119,12 +140,12 @@ nav_order: 2
 
         <div>
           <span>THEORETICAL FRAMEWORK</span>
-          <p>Swampland Program & Extra Dimensions</p>
+          <p>Swampland Program & Dark Dimension</p>
         </div>
 
         <div>
           <span>CURRENT EMPHASIS</span>
-          <p>Theoretical Foundations & Literature Study</p>
+          <p>Literature Review & Cosmological Implications</p>
         </div>
 
       </div>
@@ -134,6 +155,7 @@ nav_order: 2
         <span>Swampland</span>
         <span>Effective Field Theory</span>
         <span>Extra Dimensions</span>
+        <span>Dark Energy</span>
         <span>Cosmology</span>
       </div>
 
@@ -141,85 +163,139 @@ nav_order: 2
 
   </section>
 
+
   <!-- RESEARCH INTERESTS -->
 
   <section class="research-section">
 
     <div class="research-heading">
+
       <p class="research-eyebrow">02 / RESEARCH DIRECTIONS</p>
+
       <h2>Areas of Interest</h2>
+
       <p>
         My academic interests span several interconnected
-        areas of theoretical and mathematical physics.
+        areas of theoretical and mathematical physics,
+        ranging from quantum field theory and gravitation
+        to string theory, dualities, and their mathematical
+        foundations.
       </p>
+
     </div>
 
     <div class="research-grid">
 
       <article class="research-interest">
+
         <span class="research-number">01</span>
+
         <h3>Quantum Field Theory</h3>
+
         <p>
-          Quantum field theory, quantum electrodynamics,
-          renormalization, and effective field theory.
-          Particularly interested in the mathematical
-          foundations and consistency of field theories.
+          Quantum field theory and quantum electrodynamics,
+          with particular interest in renormalization,
+          effective field theory, and the mathematical
+          foundations and consistency of quantum field theories.
         </p>
+
       </article>
 
+
       <article class="research-interest">
+
         <span class="research-number">02</span>
+
         <h3>Gravitation & Geometry</h3>
+
         <p>
-          General relativity, differential geometry,
-          spacetime structure, and the geometric
-          formulation of gravitational theories.
+          General relativity, spacetime geometry, and
+          differential-geometric methods in gravitational
+          physics. I am interested in the geometric language
+          through which gravitational dynamics and spacetime
+          structure are described.
         </p>
+
       </article>
 
+
       <article class="research-interest">
+
         <span class="research-number">03</span>
+
         <h3>Quantum Gravity & String Theory</h3>
+
         <p>
-          Quantum-gravity consistency conditions,
-          the Swampland Program, string theory,
-          and the possibility of extra dimensions.
+          String theory as a framework for quantum gravity
+          and a possible route toward unification. I am
+          interested in how gravity, gauge interactions,
+          matter, and extra dimensions can be brought into
+          a common theoretical structure, together with
+          the roles of supersymmetry and conformal field theory.
         </p>
+
       </article>
 
+
       <article class="research-interest">
+
         <span class="research-number">04</span>
-        <h3>Cosmology</h3>
+
+        <h3>Cosmology & the Swampland</h3>
+
         <p>
-          Theoretical cosmology, the fundamental
-          structure of spacetime, and the implications
-          of high-energy physics for the universe.
+          The Swampland Program asks which low-energy
+          effective theories are compatible with quantum
+          gravity. I am interested in its implications
+          for extra dimensions, dark energy, and the
+          cosmological constant problem.
         </p>
+
       </article>
 
+
       <article class="research-interest">
+
         <span class="research-number">05</span>
-        <h3>Mathematical Physics</h3>
+
+        <h3>Dualities & Mirror Symmetry</h3>
+
         <p>
-          Mathematical structures underlying physical
-          theories, geometric methods, and the role
-          of abstract mathematical ideas in physics.
+          Dualities such as T- and S-duality and the
+          AdS/CFT correspondence show how different
+          descriptions can encode the same physics.
+          I am especially interested in mirror symmetry,
+          where distinct Calabi-Yau geometries can describe
+          equivalent physics and difficult curve-counting
+          problems may become more tractable on the mirror.
+          I am currently exploring this subject through
+          introductory reading.
         </p>
+
       </article>
 
+
       <article class="research-interest">
+
         <span class="research-number">06</span>
-        <h3>Foundations of Physics</h3>
+
+        <h3>Mathematical Physics</h3>
+
         <p>
-          Conceptual and mathematical foundations
-          of fundamental theories, and the relationships
-          between different descriptions of physical reality.
+          Mathematics is central to my interest in
+          theoretical physics. I am particularly interested
+          in differential and algebraic geometry, topology,
+          group theory, and functional analysis, and in how
+          these structures inform quantum field theory
+          and string theory.
         </p>
+
       </article>
 
     </div>
 
   </section>
+
 
   <!-- RESEARCH PERSPECTIVE -->
 
@@ -231,37 +307,54 @@ nav_order: 2
 
     <p class="research-perspective__intro">
       Beyond individual theories, I am interested in
-      the deeper principles that determine their mathematical
-      structure and physical consistency.
+      the principles that determine their mathematical
+      structure, physical consistency, and relationships
+      to one another.
     </p>
 
     <div class="research-questions">
 
       <div>
+
         <span>01</span>
+
         <p>
           <strong>Mathematical Structure</strong>
-          What mathematical principles govern the formulation
+          Which geometric, algebraic, and analytical
+          structures are essential to the formulation
           of fundamental physical theories?
         </p>
+
       </div>
 
+
       <div>
+
         <span>02</span>
+
         <p>
           <strong>Consistency & Quantum Gravity</strong>
-          What constraints does quantum gravity impose
-          on effective descriptions of nature?
+          What conditions must a low-energy effective
+          field theory satisfy to admit a consistent
+          completion in quantum gravity?
         </p>
+
       </div>
 
+
       <div>
+
         <span>03</span>
+
         <p>
-          <strong>Geometry & Spacetime</strong>
-          Could spacetime geometry emerge from a more
-          fundamental physical description?
+          <strong>Duality & Geometry</strong>
+          How can distinct geometrical spaces, such as
+          mirror Calabi-Yau manifolds, give rise to
+          equivalent physical descriptions, and what
+          does this reveal about the relationship
+          between physics and mathematics?
         </p>
+
       </div>
 
     </div>
