@@ -1,189 +1,133 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  name: Amirreza Mohammadi
+  label: Undergraduate Physics Student
+  email: amirmohammdi985@gmail.com
+  location: Tehran, Iran
+  summary: >-
+    Undergraduate physics student at Sharif University of Technology,
+    interested in uncovering the fundamental principles and mathematical
+    structures underlying the laws of nature. Research interests include
+    quantum field theory, quantum gravity, string theory and dualities,
+    mirror symmetry and geometry, gravitation, and cosmology, with a broader
+    aim of understanding how fundamental physical principles account for
+    phenomena across different scales.
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
-
+      username: amirmohammdi985-collab
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
+      - institution: Sharif University of Technology
+        location: Tehran, Iran
         area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+        studyType: Bachelor of Science
+        start_date: "2023-09"
+        end_date: present
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
-
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
+          - "Undergraduate degree in Physics (in progress)."
+          - >-
+            Theoretical physics: Analytical Mechanics I–II, Quantum Mechanics
+            I–II, Electromagnetism I–II, Thermodynamics and Statistical
+            Mechanics I–II, Special and General Relativity, Cosmology,
+            and Elementary Fundamental Particles.
+          - >-
+            Mathematics: Mathematical Physics I–II, Group and Representation
+            Theory, Differential Geometry, Algebra I, and Complex Analysis I.
+          - >-
+            Graduate-level coursework: Advanced Quantum Mechanics,
+            Advanced Thermodynamics and Statistical Mechanics,
+            and Advanced Mathematical Physics.
+      - institution: Roozbeh High School
+        location: Zanjan, Iran
+        area: Experimental Sciences
+        studyType: High School Diploma
+        start_date: "2020-09"
+        end_date: "2023-06"
+    Research Experience:
+      - bullet: >-
+          **The Swampland Program and the Dark Dimension** — Undergraduate
+          research project at the Department of Physics, Sharif University
+          of Technology. Supervisor: Prof. Amin Faraji Astaneh.
+          Investigating quantum-gravity consistency conditions, the
+          Swampland Distance Conjecture, and the Dark Dimension scenario.
+      - bullet: >-
+          **Mirror Symmetry** — Undergraduate research project.
+          Supervisor: Prof. Alireza Bahraini.
+          Studying Calabi–Yau mirror symmetry, N = (2, 2) supersymmetric
+          sigma models, T-duality, and gauged linear sigma models.
+    Independent Academic Preparation:
+      - label: Quantum Field Theory and Effective Field Theory
+        details: >-
+          Self-directed study of quantum field theory and effective field
+          theory, including MIT OCW 8.323 and selected reading from
+          Schwartz and Burgess.
+      - label: String Theory and Supersymmetry
+        details: >-
+          Independent study using Zwiebach and Polchinski, with an interest
+          in string theory, supersymmetry, and conformal field theory.
+      - label: Mathematical Foundations
+        details: >-
+          Independent study in topology, differential and algebraic geometry,
+          complex and functional analysis, and abstract algebra.
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: What Is Entropy in Stochastic Thermodynamics?
+        summary: >-
+          Collaborative project in complex systems examining the foundations
+          of entropy through the Shannon–Khinchin axioms and generalized
+          entropy.
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+          - >-
+            Examines the Shannon–Khinchin axioms and the uniqueness of
+            Boltzmann–Gibbs–Shannon entropy.
+          - >-
+            Studies generalized (c,d)-entropy in non-ergodic systems and
+            its relation to power-law and stretched-exponential distributions.
+          - >-
+            Discusses applications to ageing random walks, growing networks,
+            and black-hole thermodynamics.
+      - name: Radiating Systems — Antenna and Radar
+        summary: >-
+          Course project in Electromagnetism II, Department of Physics,
+          Sharif University of Technology.
+        highlights:
+          - >-
+            Studies electromagnetic radiation from time-dependent charge
+            and current distributions using Maxwell's equations,
+            electromagnetic potentials, and retarded potentials.
+          - >-
+            Analyzes antenna radiation patterns, far-field radiation,
+            linear dipole antennas, and loop antennas.
+          - >-
+            Examines radar range equations, receiver thermal noise,
+            signal-to-noise ratio, and detection probabilities.
+          - >-
+            Includes numerical evaluation of radiation integrals using
+            Python and Simpson's rule.
+      - name: Existence of a Solution to the Planar Isoperimetric Problem
+        summary: >-
+          Mathematical project developing compactness-based proofs
+          of existence for the planar isoperimetric problem.
+        highlights:
+          - >-
+            Develops a direct argument using parametrized curves,
+            convex hulls, and the Arzelà–Ascoli theorem.
+          - >-
+            Develops a convex-geometric approach using support functions,
+            the Blaschke selection theorem, and Hausdorff convergence.
+    Skills:
+      - name: Scientific Computing
+        keywords: "Python, Wolfram Mathematica, MATLAB"
+      - name: Scientific Writing
+        keywords: "LaTeX"
+    Languages:
+      - name: Persian
+        summary: Native
+      - name: Turkish
+        summary: Native
+      - name: English
+        summary: Fluent (self-assessed)
+    Interests:
+      - name: Fundamental Theoretical and Mathematical Physics
+        keywords: >-
+          Fundamental laws of nature, Quantum Field Theory, Quantum Gravity,
+          String Theory, Swampland Program, Dualities, Mirror Symmetry,
+          Geometry, Gravitation, Cosmology
