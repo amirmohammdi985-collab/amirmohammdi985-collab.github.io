@@ -36,22 +36,22 @@ Together, these approaches demonstrate two distinct ways of obtaining geometric 
 
 ## Mathematical Problem and Objective
 
-Let \(L>0\) be prescribed. The objective is to establish the existence of a rectifiable Jordan curve \(\Gamma^*\) satisfying
+Let \\(L>0\\) be prescribed. The objective is to establish the existence of a rectifiable Jordan curve \\(\Gamma^*\\) satisfying
 
-\[
+$$
 \operatorname{length}(\Gamma^*)=L
-\]
+$$
 
 and
 
-\[
+$$
 \operatorname{area}(R_{\Gamma^*})
 =
 \sup_{\operatorname{length}(\Gamma)=L}
 \operatorname{area}(R_\Gamma),
-\]
+$$
 
-where \(R_\Gamma\) denotes the region enclosed by \(\Gamma\).
+where \\(R_\Gamma\\) denotes the region enclosed by \\(\Gamma\\).
 
 The central difficulty is not simply finding an upper bound for the enclosed area, but proving that the supremum is actually attained by a curve belonging to the admissible class.
 
@@ -99,9 +99,9 @@ The second proof develops a different compactness framework by representing comp
 
 For a nonempty compact convex set \(K\subset\mathbb{R}^d\), its support function is defined by
 
-\[
+$$
 h_K(v)=\max_{x\in K}\langle x,v\rangle.
-\]
+$$
 
 This representation translates geometric properties of convex sets into analytical properties of functions.
 
@@ -111,11 +111,11 @@ The support-function representation establishes a correspondence between nonempt
 
 An important result identifies the Hausdorff distance between two compact convex sets with the uniform distance between their support functions restricted to the unit sphere:
 
-\[
+$$
 d_H(C,D)
 =
 \|h_C-h_D\|_{\infty}.
-\]
+$$
 
 Thus, convergence of convex sets in the Hausdorff metric becomes uniform convergence in a function space.
 
@@ -133,10 +133,10 @@ The proof establishes continuity of area under Hausdorff convergence, including 
 
 Perimeter is also extended continuously to the space of nonempty compact convex sets through its integral representation in terms of directional widths. In particular, the following estimate is established:
 
-\[
+$$
 |P(C)-P(D)|
 \leq 2\pi d_H(C,D).
-\]
+$$
 
 For degenerate limits, this extension assigns zero perimeter to a point and twice the segment length to a line segment; these values refer to the continuous extension rather than the ordinary boundary length of the degenerate set.
 
@@ -156,20 +156,20 @@ The second report also includes an optional appendix that addresses the characte
 
 It establishes the classical planar isoperimetric inequality:
 
-\[
+$$
 \operatorname{area}(R_\Gamma)
 \leq \frac{L^2}{4\pi},
-\]
+$$
 
-with equality if and only if \(\Gamma\) is a circle.
+with equality if and only if \\(\Gamma\\) is a circle.
 
 The proof uses Green's area formula for rectifiable Jordan curves, the Cauchy-Schwarz inequality, and the periodic mean-zero Wirtinger inequality.
 
 The equality conditions in these inequalities are then used to show that the maximizing curve must be circular, with radius
 
-\[
+$$
 r=\frac{L}{2\pi}.
-\]
+$$
 
 Importantly, this appendix provides an independent proof of the sharp inequality and is not used in the main compactness-based existence argument.
 
