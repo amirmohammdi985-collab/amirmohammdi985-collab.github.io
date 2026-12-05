@@ -1,7 +1,17 @@
 ---
 layout: page
 title: "Is the One-Way Speed of Light a Physical Quantity or a Convention?"
-description: "A conceptual study of the operational meaning of the one-way speed of light in special relativity, focusing on clock synchronization, distant simultaneity, and the Einstein–Reichenbach conventions."
+description: >-
+  This project investigates whether the one-way speed
+  of light is an independently measurable physical
+  quantity or a convention tied to the synchronization
+  of distant clocks. Starting from the experimentally
+  accessible round-trip speed, it examines Einstein
+  synchronization and the Reichenbach convention.
+  It explores how different assignments of the one-way
+  speed can preserve the empirical predictions of
+  special relativity while changing the coordinate
+  description of distant simultaneity.
 importance: 4
 category: work
 ---
