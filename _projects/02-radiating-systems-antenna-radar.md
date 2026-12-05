@@ -30,13 +30,13 @@ category: work
 
 Radiating electromagnetic systems provide the physical foundation for wireless communication, electromagnetic sensing, and radar technology. This project investigates the theoretical principles governing electromagnetic radiation and explores their applications in antenna design and radar detection.
 
-The first part develops the radiation mechanism from Maxwell's equations using electromagnetic scalar and vector potentials, gauge invariance, the Lorenz condition, and retarded potentials. It examines the near-, intermediate-, and far-field regions of an antenna, emphasizing the transverse nature of radiation fields and their asymptotic \(1/r\) dependence in the far zone.
+The first part develops the radiation mechanism from Maxwell's equations using electromagnetic scalar and vector potentials, gauge invariance, the Lorenz condition, and retarded potentials. It examines the near-, intermediate-, and far-field regions of an antenna, emphasizing the transverse nature of radiation fields and their asymptotic \\(1/r\\) dependence in the far zone.
 
-The theoretical framework is then applied to center-fed linear antennas and loop antennas. Their current distributions, radiation patterns, angular power distributions, total radiated power, and radiation resistance are investigated. Particular attention is given to the half-wavelength dipole, whose radiation resistance is approximately \(73\,\Omega\), as well as to the distinct radiation characteristics of electrically small and large loop antennas. Antenna efficiency, gain, and bandwidth are also discussed as important measures of antenna performance.
+The theoretical framework is then applied to center-fed linear antennas and loop antennas. Their current distributions, radiation patterns, angular power distributions, total radiated power, and radiation resistance are investigated. Particular attention is given to the half-wavelength dipole, whose radiation resistance is approximately \\(73\,\Omega\\), as well as to the distinct radiation characteristics of electrically small and large loop antennas. Antenna efficiency, gain, and bandwidth are also discussed as important measures of antenna performance.
 
 The second part examines radar systems and the electromagnetic principles underlying target detection and ranging. Starting from the radar range equation, the analysis incorporates target radar cross section, antenna gain, effective aperture, and minimum detectable signal. The effects of receiver thermal noise and noise figure are subsequently introduced, leading to a statistical treatment of threshold detection, probability of detection, and probability of false alarm.
 
-Finally, numerical Python implementations based on Simpson's integration rule are developed to evaluate radiation integrals and calculate the radiation resistance of linear and loop antennas. The numerical result for the half-wavelength dipole provides an estimate of approximately \(72.98\,\Omega\), consistent with the theoretical value of \(73\,\Omega\).
+Finally, numerical Python implementations based on Simpson's integration rule are developed to evaluate radiation integrals and calculate the radiation resistance of linear and loop antennas. The numerical result for the half-wavelength dipole provides an estimate of approximately \\(72.98\,\Omega\\), consistent with the theoretical value of \\(73\,\Omega\\).
 
 ## Theoretical Foundations of Electromagnetic Radiation
 
@@ -48,7 +48,7 @@ For time-harmonic sources, the resulting fields are analyzed in different spatia
 
 - **Near Field:** The region dominated by the local electromagnetic field structure.
 - **Intermediate Field:** The transition region between near-field behavior and asymptotic radiation.
-- **Far Field:** The radiation zone, where the fields become transverse outgoing spherical waves with an amplitude proportional to \(1/r\).
+- **Far Field:** The radiation zone, where the fields become transverse outgoing spherical waves with an amplitude proportional to \\(1/r\\).
 
 This formulation establishes the theoretical basis for analyzing antenna radiation patterns and power distributions.
 
@@ -70,19 +70,19 @@ It also examines three important performance parameters:
 
 A thin, center-fed linear antenna is studied through its sinusoidal current distribution and the corresponding far-field electromagnetic potentials.
 
-The angular distribution of radiated power is derived as a function of the electrical length \(kl\). The analysis includes the short-dipole limit, radiation patterns, integration of the Poynting vector over a spherical surface, and calculation of total radiated power.
+The angular distribution of radiated power is derived as a function of the electrical length \\(kl\\). The analysis includes the short-dipole limit, radiation patterns, integration of the Poynting vector over a spherical surface, and calculation of total radiated power.
 
 The half-wavelength dipole is treated as a particularly important case. Its radiation resistance is obtained theoretically as approximately
 
-\[
+$$
 R_r \simeq 73\,\Omega,
-\]
+$$
 
-which makes it suitable for matching with commonly used \(50\,\Omega\) and \(75\,\Omega\) transmission lines.
+which makes it suitable for matching with commonly used \\(50\,\Omega\\) and \\(75\,\Omega\\) transmission lines.
 
 **3. Loop Antennas**
 
-Circular loop antennas are investigated through their current distributions and radiation-zone vector potentials. The analysis employs Bessel functions, particularly the first-order Bessel function \(J_1\), to obtain the angular distribution of radiated power.
+Circular loop antennas are investigated through their current distributions and radiation-zone vector potentials. The analysis employs Bessel functions, particularly the first-order Bessel function \\(J_1\\), to obtain the angular distribution of radiated power.
 
 The distinction between electrically small and electrically large loops is examined, including their radiation patterns, total radiated power, and radiation resistance.
 
@@ -104,9 +104,9 @@ The relationship between received power and minimum detectable signal is used to
 
 The analysis introduces Johnson thermal noise and its dependence on receiver bandwidth and absolute temperature:
 
-\[
+$$
 P_n = kTB.
-\]
+$$
 
 The receiver noise figure is subsequently used to characterize the degradation of the signal-to-noise ratio through a practical receiving system.
 
@@ -135,9 +135,9 @@ Two antenna configurations are considered:
 
 For the half-wavelength linear dipole, the numerical implementation yields
 
-\[
+$$
 R_r \approx 72.97697\,\Omega,
-\]
+$$
 
 in close agreement with the analytical result.
 
