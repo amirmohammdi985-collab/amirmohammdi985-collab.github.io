@@ -21,7 +21,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Algebra I</h2>
-            <p class="card-text">Problem Sets 1–9</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -32,7 +32,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Introduction to Cosmology</h2>
-            <p class="card-text">Problem Sets and Solutions</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -43,7 +43,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Differential Geometry</h2>
-            <p class="card-text">Combined Problem Sets</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -54,7 +54,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Particle Physics</h2>
-            <p class="card-text">Combined Problem Sets</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -65,7 +65,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Group Theory</h2>
-            <p class="card-text">Problem Sets 1–4</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -76,7 +76,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Mathematical Physics I</h2>
-            <p class="card-text">Course Problem Sets</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -87,7 +87,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Mathematical Physics II</h2>
-            <p class="card-text">Course Problem Sets</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -98,7 +98,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Advanced Mathematical Physics</h2>
-            <p class="card-text">Problem Sets 1–9</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -109,7 +109,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Special Relativity</h2>
-            <p class="card-text">English Problem Sets</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -120,7 +120,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Thermodynamics and Statistical Mechanics I</h2>
-            <p class="card-text">Course Problem Sets</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -131,7 +131,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Thermodynamics and Statistical Mechanics II</h2>
-            <p class="card-text">Course Problem Sets</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
@@ -142,7 +142,7 @@ training.
         <div class="card h-100 hoverable">
           <div class="card-body">
             <h2 class="card-title">Thermodynamics and Statistical Mechanics III</h2>
-            <p class="card-text">Problem Sets 1–4</p>
+            <p class="card-text">Problem Sets</p>
           </div>
         </div>
       </a>
